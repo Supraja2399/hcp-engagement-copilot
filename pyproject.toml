@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hcp-engagement-copilot"
+version = "0.1.0"
+description = "HCP Engagement Copilot — simulated LangGraph agent over fictional pharma/HCP data (proof build)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.115.6",
+    "uvicorn==0.34.0",
+    "pydantic==2.10.4",
+    "langgraph==0.2.62",
+    "langchain-core==0.3.34",
+    "httpx==0.28.1",
+    "sse-starlette==2.2.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

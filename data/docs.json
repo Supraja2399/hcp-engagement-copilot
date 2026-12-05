@@ -1,0 +1,290 @@
+[
+  {
+    "id": "DOC-001",
+    "category": "approved_resources",
+    "title": "Cardiorel \u2014 Approved Product Summary (cardiology)",
+    "text": "Cardiorel is indicated for moderate-to-severe hypertension in adults. Dosing: 10 mg once daily, may titrate to 20 mg after 2 weeks. Contraindications: hypersensitivity to the active ingredient; severe hepatic impairment. Store at 20-25 C. Protect from moisture. This summary is drawn from the approved product labeling for Cardiorel. For full prescribing information, refer to the approved labeling."
+  },
+  {
+    "id": "DOC-002",
+    "category": "safety_info",
+    "title": "Cardiorel \u2014 Safety and Monitoring Guidance",
+    "text": "Safety information for Cardiorel (cardiology). Contraindications: hypersensitivity to the active ingredient; severe hepatic impairment. Patients should be monitored for hypersensitivity reactions. Report adverse events through the approved safety reporting channel. Do not use Cardiorel outside its approved indication."
+  },
+  {
+    "id": "DOC-003",
+    "category": "approved_resources",
+    "title": "Dermaclear \u2014 Approved Product Summary (dermatology)",
+    "text": "Dermaclear is indicated for moderate plaque psoriasis in adults. Dosing: One 50 mg tablet once daily with food. Contraindications: active serious infection; known hypersensitivity. Store at 20-25 C. Keep in original container. This summary is drawn from the approved product labeling for Dermaclear. For full prescribing information, refer to the approved labeling."
+  },
+  {
+    "id": "DOC-004",
+    "category": "safety_info",
+    "title": "Dermaclear \u2014 Safety and Monitoring Guidance",
+    "text": "Safety information for Dermaclear (dermatology). Contraindications: active serious infection; known hypersensitivity. Patients should be monitored for hypersensitivity reactions. Report adverse events through the approved safety reporting channel. Do not use Dermaclear outside its approved indication."
+  },
+  {
+    "id": "DOC-005",
+    "category": "approved_resources",
+    "title": "Neurovant \u2014 Approved Product Summary (neurology)",
+    "text": "Neurovant is indicated for adjunctive treatment of partial-onset seizures in adults. Dosing: 100 mg twice daily, titrated over 4 weeks to a maximum of 400 mg daily. Contraindications: history of severe psychiatric disorder; hypersensitivity. Store below 30 C. Do not freeze. This summary is drawn from the approved product labeling for Neurovant. For full prescribing information, refer to the approved labeling."
+  },
+  {
+    "id": "DOC-006",
+    "category": "safety_info",
+    "title": "Neurovant \u2014 Safety and Monitoring Guidance",
+    "text": "Safety information for Neurovant (neurology). Contraindications: history of severe psychiatric disorder; hypersensitivity. Patients should be monitored for hypersensitivity reactions. Report adverse events through the approved safety reporting channel. Do not use Neurovant outside its approved indication."
+  },
+  {
+    "id": "DOC-007",
+    "category": "approved_resources",
+    "title": "Pulmovair \u2014 Approved Product Summary (respiratory)",
+    "text": "Pulmovair is indicated for maintenance treatment of moderate COPD in adults. Dosing: One inhalation twice daily, morning and evening. Contraindications: hypersensitivity; not for acute bronchospasm rescue. Store at 15-30 C. Keep inhaler dry. This summary is drawn from the approved product labeling for Pulmovair. For full prescribing information, refer to the approved labeling."
+  },
+  {
+    "id": "DOC-008",
+    "category": "safety_info",
+    "title": "Pulmovair \u2014 Safety and Monitoring Guidance",
+    "text": "Safety information for Pulmovair (respiratory). Contraindications: hypersensitivity; not for acute bronchospasm rescue. Patients should be monitored for hypersensitivity reactions. Report adverse events through the approved safety reporting channel. Do not use Pulmovair outside its approved indication."
+  },
+  {
+    "id": "DOC-009",
+    "category": "approved_resources",
+    "title": "GlycoBalance \u2014 Approved Product Summary (endocrinology)",
+    "text": "GlycoBalance is indicated for type 2 diabetes mellitus in adults as adjunct to diet and exercise. Dosing: 5 mg once daily, may increase to 10 mg after 4 weeks. Contraindications: type 1 diabetes; diabetic ketoacidosis; severe renal impairment. Store at 20-25 C. Protect from light. This summary is drawn from the approved product labeling for GlycoBalance. For full prescribing information, refer to the approved labeling."
+  },
+  {
+    "id": "DOC-010",
+    "category": "safety_info",
+    "title": "GlycoBalance \u2014 Safety and Monitoring Guidance",
+    "text": "Safety information for GlycoBalance (endocrinology). Contraindications: type 1 diabetes; diabetic ketoacidosis; severe renal impairment. Patients should be monitored for hypersensitivity reactions. Report adverse events through the approved safety reporting channel. Do not use GlycoBalance outside its approved indication."
+  },
+  {
+    "id": "DOC-011",
+    "category": "approved_resources",
+    "title": "Oncovel \u2014 Approved Product Summary (oncology)",
+    "text": "Oncovel is indicated for advanced non-small cell lung cancer after prior therapy, in adults. Dosing: 150 mg once daily on an empty stomach. Contraindications: severe hepatic impairment; concomitant strong CYP3A inhibitors. Store at 20-25 C. Keep out of reach of children. This summary is drawn from the approved product labeling for Oncovel. For full prescribing information, refer to the approved labeling."
+  },
+  {
+    "id": "DOC-012",
+    "category": "safety_info",
+    "title": "Oncovel \u2014 Safety and Monitoring Guidance",
+    "text": "Safety information for Oncovel (oncology). Contraindications: severe hepatic impairment; concomitant strong CYP3A inhibitors. Patients should be monitored for hypersensitivity reactions. Report adverse events through the approved safety reporting channel. Do not use Oncovel outside its approved indication."
+  },
+  {
+    "id": "DOC-013",
+    "category": "approved_resources",
+    "title": "Rheumexa \u2014 Approved Product Summary (rheumatology)",
+    "text": "Rheumexa is indicated for moderate-to-severe rheumatoid arthritis in adults. Dosing: 20 mg subcutaneous injection once weekly. Contraindications: active tuberculosis; severe infection; hypersensitivity. Refrigerate at 2-8 C. Do not freeze or shake. This summary is drawn from the approved product labeling for Rheumexa. For full prescribing information, refer to the approved labeling."
+  },
+  {
+    "id": "DOC-014",
+    "category": "safety_info",
+    "title": "Rheumexa \u2014 Safety and Monitoring Guidance",
+    "text": "Safety information for Rheumexa (rheumatology). Contraindications: active tuberculosis; severe infection; hypersensitivity. Patients should be monitored for hypersensitivity reactions. Report adverse events through the approved safety reporting channel. Do not use Rheumexa outside its approved indication."
+  },
+  {
+    "id": "DOC-015",
+    "category": "approved_resources",
+    "title": "Ophthalux \u2014 Approved Product Summary (ophthalmology)",
+    "text": "Ophthalux is indicated for neovascular age-related macular degeneration in adults. Dosing: 2 mg intravitreal injection every 8 weeks after 3 monthly loading doses. Contraindications: ocular infection; active intraocular inflammation; hypersensitivity. Refrigerate at 2-8 C. Protect from light. This summary is drawn from the approved product labeling for Ophthalux. For full prescribing information, refer to the approved labeling."
+  },
+  {
+    "id": "DOC-016",
+    "category": "safety_info",
+    "title": "Ophthalux \u2014 Safety and Monitoring Guidance",
+    "text": "Safety information for Ophthalux (ophthalmology). Contraindications: ocular infection; active intraocular inflammation; hypersensitivity. Patients should be monitored for hypersensitivity reactions. Report adverse events through the approved safety reporting channel. Do not use Ophthalux outside its approved indication."
+  },
+  {
+    "id": "DOC-017",
+    "category": "coverage_access",
+    "title": "Coverage and Access \u2014 Meridian Health Plan",
+    "text": "Meridian Health Plan: prior authorization required for all brand specialty drugs; decision within 72 hours for standard requests and 24 hours for urgent requests. Coverage verification is available for any prescribed product. If a request is denied, an appeal may be submitted with supporting clinical documentation. Contact the payer directly for benefit details."
+  },
+  {
+    "id": "DOC-018",
+    "category": "coverage_access",
+    "title": "Coverage and Access \u2014 BeaconCare PPO",
+    "text": "BeaconCare PPO: step therapy required: documented failure of two generic alternatives before brand approval. Coverage verification is available for any prescribed product. If a request is denied, an appeal may be submitted with supporting clinical documentation. Contact the payer directly for benefit details."
+  },
+  {
+    "id": "DOC-019",
+    "category": "coverage_access",
+    "title": "Coverage and Access \u2014 SummitCare HMO",
+    "text": "SummitCare HMO: prior authorization required; quantity limits apply; specialty drugs dispensed through network specialty pharmacy only. Coverage verification is available for any prescribed product. If a request is denied, an appeal may be submitted with supporting clinical documentation. Contact the payer directly for benefit details."
+  },
+  {
+    "id": "DOC-020",
+    "category": "coverage_access",
+    "title": "Coverage and Access \u2014 Lakeside Mutual",
+    "text": "Lakeside Mutual: coverage verification available by phone or portal; prior authorization decision within 5 business days. Coverage verification is available for any prescribed product. If a request is denied, an appeal may be submitted with supporting clinical documentation. Contact the payer directly for benefit details."
+  },
+  {
+    "id": "DOC-021",
+    "category": "coverage_access",
+    "title": "Coverage and Access \u2014 Pioneer Health Network",
+    "text": "Pioneer Health Network: prior authorization required for specialty tier drugs; appeals accepted within 60 days of denial. Coverage verification is available for any prescribed product. If a request is denied, an appeal may be submitted with supporting clinical documentation. Contact the payer directly for benefit details."
+  },
+  {
+    "id": "DOC-022",
+    "category": "coverage_access",
+    "title": "Coverage and Access \u2014 Atlas Federal Employees Plan",
+    "text": "Atlas Federal Employees Plan: prior authorization required; 30-day supply limit for specialty medications. Coverage verification is available for any prescribed product. If a request is denied, an appeal may be submitted with supporting clinical documentation. Contact the payer directly for benefit details."
+  },
+  {
+    "id": "DOC-023",
+    "category": "coverage_access",
+    "title": "Coverage and Access \u2014 Harborview Medicaid Managed Care",
+    "text": "Harborview Medicaid Managed Care: preferred drug list applies; non-preferred drugs require prior authorization with documented medical necessity. Coverage verification is available for any prescribed product. If a request is denied, an appeal may be submitted with supporting clinical documentation. Contact the payer directly for benefit details."
+  },
+  {
+    "id": "DOC-024",
+    "category": "coverage_access",
+    "title": "Coverage and Access \u2014 Crestline Commercial",
+    "text": "Crestline Commercial: specialty drugs covered under pharmacy benefit; prior authorization decision within 72 hours. Coverage verification is available for any prescribed product. If a request is denied, an appeal may be submitted with supporting clinical documentation. Contact the payer directly for benefit details."
+  },
+  {
+    "id": "DOC-025",
+    "category": "sample_policies",
+    "title": "Sample Program Policy \u2014 Cardiorel",
+    "text": "Sample packs of 10 mg are available to licensed prescribers; maximum 2 sample packs per patient per year; samples may not be provided to patients with government-funded coverage. All samples are provided under the Prescription Drug Marketing Act (PDMA) and company sample policy. Samples are for prescriber use in patient care only and must be documented. Sample requests are reviewed by the compliance team before fulfillment."
+  },
+  {
+    "id": "DOC-026",
+    "category": "sample_policies",
+    "title": "Sample Program Policy \u2014 Dermaclear",
+    "text": "Starter kits are available through the sample program; one starter kit per patient; prescriber must document the sample in the patient record. All samples are provided under the Prescription Drug Marketing Act (PDMA) and company sample policy. Samples are for prescriber use in patient care only and must be documented. Sample requests are reviewed by the compliance team before fulfillment."
+  },
+  {
+    "id": "DOC-027",
+    "category": "sample_policies",
+    "title": "Sample Program Policy \u2014 Neurovant",
+    "text": "Samples are available for titration initiation only; maximum 14-day supply per patient; no samples for patients under 18. All samples are provided under the Prescription Drug Marketing Act (PDMA) and company sample policy. Samples are for prescriber use in patient care only and must be documented. Sample requests are reviewed by the compliance team before fulfillment."
+  },
+  {
+    "id": "DOC-028",
+    "category": "sample_policies",
+    "title": "Sample Program Policy \u2014 Pulmovair",
+    "text": "Inhaler samples are available; one device per patient for technique training; samples may not be resold or billed. All samples are provided under the Prescription Drug Marketing Act (PDMA) and company sample policy. Samples are for prescriber use in patient care only and must be documented. Sample requests are reviewed by the compliance team before fulfillment."
+  },
+  {
+    "id": "DOC-029",
+    "category": "sample_policies",
+    "title": "Sample Program Policy \u2014 GlycoBalance",
+    "text": "Sample packs available; maximum 30-day supply per patient per year; samples require prescriber attestation of eligibility. All samples are provided under the Prescription Drug Marketing Act (PDMA) and company sample policy. Samples are for prescriber use in patient care only and must be documented. Sample requests are reviewed by the compliance team before fulfillment."
+  },
+  {
+    "id": "DOC-030",
+    "category": "sample_policies",
+    "title": "Sample Program Policy \u2014 Oncovel",
+    "text": "No samples available; access is through the patient assistance program and specialty pharmacy only. All samples are provided under the Prescription Drug Marketing Act (PDMA) and company sample policy. Samples are for prescriber use in patient care only and must be documented. Sample requests are reviewed by the compliance team before fulfillment."
+  },
+  {
+    "id": "DOC-031",
+    "category": "sample_policies",
+    "title": "Sample Program Policy \u2014 Rheumexa",
+    "text": "Injection training kits are available; samples are limited to one training kit per practice per quarter. All samples are provided under the Prescription Drug Marketing Act (PDMA) and company sample policy. Samples are for prescriber use in patient care only and must be documented. Sample requests are reviewed by the compliance team before fulfillment."
+  },
+  {
+    "id": "DOC-032",
+    "category": "sample_policies",
+    "title": "Sample Program Policy \u2014 Ophthalux",
+    "text": "No samples available; administration is in-office by a qualified ophthalmologist only. All samples are provided under the Prescription Drug Marketing Act (PDMA) and company sample policy. Samples are for prescriber use in patient care only and must be documented. Sample requests are reviewed by the compliance team before fulfillment."
+  },
+  {
+    "id": "DOC-033",
+    "category": "msl_support",
+    "title": "Medical Science Liaison Support \u2014 Cardiorel",
+    "text": "Medical Science Liaisons can discuss published trial data, real-world evidence, and dosing in special populations on request. MSL engagements are scientific exchanges, not promotional visits. To request an MSL engagement, submit a support request with the topic and preferred timing. MSLs do not provide prescribing recommendations for individual patients."
+  },
+  {
+    "id": "DOC-034",
+    "category": "msl_support",
+    "title": "Medical Science Liaison Support \u2014 Dermaclear",
+    "text": "MSLs can share peer-reviewed publications on long-term safety and comparative effectiveness on request. MSL engagements are scientific exchanges, not promotional visits. To request an MSL engagement, submit a support request with the topic and preferred timing. MSLs do not provide prescribing recommendations for individual patients."
+  },
+  {
+    "id": "DOC-035",
+    "category": "msl_support",
+    "title": "Medical Science Liaison Support \u2014 Neurovant",
+    "text": "MSLs can discuss titration protocols, drug-interaction data, and seizure-control outcomes from published studies. MSL engagements are scientific exchanges, not promotional visits. To request an MSL engagement, submit a support request with the topic and preferred timing. MSLs do not provide prescribing recommendations for individual patients."
+  },
+  {
+    "id": "DOC-036",
+    "category": "msl_support",
+    "title": "Medical Science Liaison Support \u2014 Pulmovair",
+    "text": "MSLs can present inhaler technique training materials and published adherence data to clinical staff. MSL engagements are scientific exchanges, not promotional visits. To request an MSL engagement, submit a support request with the topic and preferred timing. MSLs do not provide prescribing recommendations for individual patients."
+  },
+  {
+    "id": "DOC-037",
+    "category": "msl_support",
+    "title": "Medical Science Liaison Support \u2014 GlycoBalance",
+    "text": "MSLs can discuss cardiovascular outcome trial results and renal-function monitoring guidance from the label. MSL engagements are scientific exchanges, not promotional visits. To request an MSL engagement, submit a support request with the topic and preferred timing. MSLs do not provide prescribing recommendations for individual patients."
+  },
+  {
+    "id": "DOC-038",
+    "category": "msl_support",
+    "title": "Medical Science Liaison Support \u2014 Oncovel",
+    "text": "MSLs can share biomarker testing guidance and published progression-free survival data on request. MSL engagements are scientific exchanges, not promotional visits. To request an MSL engagement, submit a support request with the topic and preferred timing. MSLs do not provide prescribing recommendations for individual patients."
+  },
+  {
+    "id": "DOC-039",
+    "category": "msl_support",
+    "title": "Medical Science Liaison Support \u2014 Rheumexa",
+    "text": "MSLs can discuss immunogenicity data and published long-term safety outcomes. MSL engagements are scientific exchanges, not promotional visits. To request an MSL engagement, submit a support request with the topic and preferred timing. MSLs do not provide prescribing recommendations for individual patients."
+  },
+  {
+    "id": "DOC-040",
+    "category": "msl_support",
+    "title": "Medical Science Liaison Support \u2014 Ophthalux",
+    "text": "MSLs can share published visual-acuity outcomes and injection-interval data. MSL engagements are scientific exchanges, not promotional visits. To request an MSL engagement, submit a support request with the topic and preferred timing. MSLs do not provide prescribing recommendations for individual patients."
+  },
+  {
+    "id": "DOC-041",
+    "category": "enrollment_support",
+    "title": "Enrollment \u2014 Patient Support Program",
+    "text": "The patient support program assists with enrollment, benefits verification, and copay support for eligible patients. Enrollment requires prescriber attestation and patient consent. Support requests are reviewed within 2 business days."
+  },
+  {
+    "id": "DOC-042",
+    "category": "enrollment_support",
+    "title": "Enrollment \u2014 Copay Assistance Eligibility",
+    "text": "Copay assistance is available for commercially insured patients who meet program criteria. Patients with government-funded coverage are not eligible for copay assistance. Eligibility is verified during enrollment."
+  },
+  {
+    "id": "DOC-043",
+    "category": "enrollment_support",
+    "title": "Enrollment \u2014 Prior Authorization Support",
+    "text": "The support team prepares prior authorization documentation from the prescriber's clinical notes and submits it to the payer. Turnaround depends on the payer; standard requests are tracked until a decision is received."
+  },
+  {
+    "id": "DOC-044",
+    "category": "enrollment_support",
+    "title": "Enrollment \u2014 Appeals Support",
+    "text": "If a prior authorization is denied, the support team can help prepare an appeal with additional clinical documentation. Appeals must be filed within the payer's stated window, typically 60 days from denial."
+  },
+  {
+    "id": "DOC-045",
+    "category": "enrollment_support",
+    "title": "Enrollment \u2014 Specialty Pharmacy Coordination",
+    "text": "Specialty medications are dispensed through network specialty pharmacies. The support team coordinates shipment, storage requirements, and delivery confirmation with the pharmacy and the prescriber's office."
+  },
+  {
+    "id": "DOC-046",
+    "category": "enrollment_support",
+    "title": "Enrollment \u2014 Patient Assistance Program",
+    "text": "Uninsured or underinsured patients may qualify for the patient assistance program. Eligibility is based on income and insurance status. Applications are reviewed within 5 business days of receipt of complete documentation."
+  },
+  {
+    "id": "DOC-047",
+    "category": "enrollment_support",
+    "title": "Enrollment \u2014 Benefits Verification",
+    "text": "Benefits verification confirms the patient's pharmacy benefit, prior authorization requirements, and estimated out-of-pocket cost before treatment begins. Results are shared with the prescriber's office within 2 business days."
+  },
+  {
+    "id": "DOC-048",
+    "category": "enrollment_support",
+    "title": "Enrollment \u2014 Nurse Educator Visit",
+    "text": "A nurse educator visit can be requested for injection training or inhaler technique training. Visits are scheduled by the support team and are educational only; they do not replace clinical care."
+  }
+]
