@@ -1,9 +1,4 @@
-# HCP Engagement Copilot — Impiricus AI Engineer proof build (SIMULATION)
-
-> **This is a simulation.** A LangGraph agent over a fictional pharma/HCP-engagement
-> product, built as a proof project for an AI Engineer application at Impiricus.
-> All drugs, physicians, payers, policies, and data are invented. Nothing here
-> is an Impiricus deployment, an Impiricus product, or real patient data.
+# HCP Engagement Copilot — SIMULATION
 
 ## What it does
 
@@ -24,6 +19,13 @@ A physician (or HCP-facing user) asks a question in plain language. The agent:
 **Nothing is ever auto-executed.** A sample/coverage/support request goes live
 only when a human confirms it AND the `approval.confirmed` webhook arrives.
 Confirming alone is not enough; the webhook alone is not enough.
+
+## Background
+
+> **This is a simulation.** A LangGraph agent over a fictional pharma/HCP-engagement
+> product, built as a proof project for an AI Engineer application at Impiricus.
+> All drugs, physicians, payers, policies, and data are invented. Nothing here
+> is an Impiricus deployment, an Impiricus product, or real patient data.
 
 ## Simulated vs real
 
